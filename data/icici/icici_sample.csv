@@ -1,0 +1,4 @@
+date,description,amount,balance
+2025-01-01,Opening Balance,0,1000
+2025-01-05,ATM withdrawal,-100,900
+2025-01-20,Salary,2000,2900
